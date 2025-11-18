@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Streamz
+Comment=Streamz
+Exec=omarchy-launch-webapp https://www.streamz.be/streamz
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/Streamz.png
+StartupNotify=true

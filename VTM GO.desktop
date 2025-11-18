@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=VTM GO
+Comment=VTM GO
+Exec=omarchy-launch-webapp https://www.vtmgo.be/vtmgo
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/VTM GO.png
+StartupNotify=true

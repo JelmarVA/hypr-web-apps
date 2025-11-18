@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Miro
+Comment=Miro
+Exec=omarchy-launch-webapp https://miro.com/app/dashboard/
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/Miro.png
+StartupNotify=true

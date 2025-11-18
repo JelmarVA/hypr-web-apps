@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Automation
+Comment=Automation
+Exec=omarchy-launch-webapp https://automation.jelmar-van-aert.be/home/workflows
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/Automation.png
+StartupNotify=true

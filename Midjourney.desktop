@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Midjourney
+Comment=Midjourney
+Exec=omarchy-launch-webapp https://www.midjourney.com/explore?tab=video_top
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/Midjourney.png
+StartupNotify=true

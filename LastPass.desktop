@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=LastPass
+Comment=LastPass
+Exec=omarchy-launch-webapp https://lastpass.com/vault/?lpnorefresh=1
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/LastPass.png
+StartupNotify=true

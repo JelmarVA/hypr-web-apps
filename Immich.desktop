@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Immich
+Comment=Immich
+Exec=omarchy-launch-webapp http://192.168.68.72:2283
+Terminal=false
+Type=Application
+Icon=/home/jelmar/.local/share/applications/icons/Immich.png
+StartupNotify=true
